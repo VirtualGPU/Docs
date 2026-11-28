@@ -1,0 +1,52 @@
+name: Sync Docs
+
+# Pulls the docs and the profile list from VirtualGPU main, then commits what
+# changed. The push deploys the site.
+
+on:
+  schedule:
+    - cron: "37 4 * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: sync-docs
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-24.04
+    environment: sync
+    # The push goes through the deploy key, which can bypass the main ruleset.
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          ssh-key: ${{ secrets.SYNC_DEPLOY_KEY }}
+          # The commit step pushes with it.
+          persist-credentials: true
+
+      - name: Setup Node
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: ".nvmrc"
+
+      - run: npm ci --ignore-scripts
+      - run: npm run sync
+      - run: npm run build
+
+      - name: Commit
+        run: |
+          git add docs src/data
+          if git diff --cached --quiet; then
+            echo "Docs are up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: sync docs"
+          git push

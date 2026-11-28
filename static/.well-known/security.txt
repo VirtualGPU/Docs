@@ -1,0 +1,7 @@
+Contact: https://github.com/VirtualGPU/VirtualGPU/security/advisories/new
+Contact: mailto:mail@virtualgpu.site
+Expires: 2027-11-28T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://virtualgpu.site/.well-known/security.txt
+Canonical: https://docs.virtualgpu.site/.well-known/security.txt
+Policy: https://github.com/VirtualGPU/.github/blob/main/SECURITY.md

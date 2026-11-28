@@ -1,0 +1,42 @@
+[
+  {
+    "name": "a100-80gb",
+    "sku": "NVIDIA A100-SXM4-80GB"
+  },
+  {
+    "name": "ascend910b3",
+    "sku": "Huawei Ascend 910B3"
+  },
+  {
+    "name": "gb10",
+    "sku": "NVIDIA GB10"
+  },
+  {
+    "name": "l4",
+    "sku": "NVIDIA L4"
+  },
+  {
+    "name": "l40s",
+    "sku": "NVIDIA L40S"
+  },
+  {
+    "name": "rtx3070",
+    "sku": "NVIDIA GeForce RTX 3070"
+  },
+  {
+    "name": "rtx4070",
+    "sku": "NVIDIA GeForce RTX 4070"
+  },
+  {
+    "name": "rtx4090",
+    "sku": "NVIDIA GeForce RTX 4090"
+  },
+  {
+    "name": "rtxpro5000-72gb",
+    "sku": "NVIDIA RTX PRO 5000 72GB Blackwell"
+  },
+  {
+    "name": "rtxpro6000",
+    "sku": "NVIDIA RTX PRO 6000 Blackwell Server Edition"
+  }
+]

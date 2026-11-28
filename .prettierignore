@@ -1,0 +1,9 @@
+build
+node_modules
+package-lock.json
+
+.docusaurus
+
+# Made by npm run sync
+docs
+src/data/*.json

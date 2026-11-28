@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Problem with VirtualGPU itself?
+    url: https://github.com/VirtualGPU/VirtualGPU/issues/new/choose
+    about: Wrong rankings, profiles, the Triton frontend and the package. This repo is only for the docs site.
+  - name: Security problem
+    url: https://github.com/VirtualGPU/.github/blob/main/SECURITY.md
+    about: Report it privately. Never in a public issue.
