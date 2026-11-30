@@ -24,6 +24,10 @@
     "sku": "NVIDIA GeForce RTX 3070"
   },
   {
+    "name": "rtx4060-laptop",
+    "sku": "NVIDIA GeForce RTX 4060 Laptop GPU"
+  },
+  {
     "name": "rtx4070",
     "sku": "NVIDIA GeForce RTX 4070"
   },
