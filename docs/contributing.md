@@ -103,6 +103,8 @@ python scripts/prediction_diff.py /tmp/vgpu-base.json /tmp/vgpu-candidate.json
 
 ## Contributing a GPU profile
 
+Edit the JSON files in `profiles/`. The Python package uses a relative symlink to bundle those same files in wheels and source distributions.
+
 If you have a GPU we don't have a profile for, measuring it is the most useful thing you can do. See [contributing a profile](./guides/contributing-a-profile.md).
 
 ## Support

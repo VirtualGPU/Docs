@@ -8,12 +8,16 @@ custom_edit_url: "https://github.com/VirtualGPU/VirtualGPU/edit/main/CHANGELOG.m
 
 ### Added
 
+- NVIDIA Tesla T4 (`sm_75`) profile and Turing microbenchmark support (`16x8x8` FP16 MMA, synchronous loop barriers and small-L2 working-set sizing, suite `0.24.0`)
 - PyPI Trusted Publishing with PEP 740 build attestations, `aarch64` wheel verification, and `sdist` and `twine check --strict` validation in the release workflow
 
 ### Fixed
 
 - Make pairwise 5% verdicts symmetric when swapping variants and derive canonical config IDs in autotune so tied shortlists do not depend on input order
 - The package reports version 0.3.0 when the native core is missing, instead of 0.2.0
+- Invalidate cached compilation results when a JIT dependency changes, and preserve supported GEMM row strides in the IR and its cache
+- Export each set of IRs into a new directory, report the compiled target alongside the profile, and share profile draws across multi-config predictions
+- Bundle the measured GPU profiles in wheels built directly from a source checkout
 
 ## 0.3.0
 

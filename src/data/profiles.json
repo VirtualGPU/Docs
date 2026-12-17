@@ -4,6 +4,10 @@
     "sku": "NVIDIA A100-SXM4-80GB"
   },
   {
+    "name": "ascend910b2",
+    "sku": "Huawei Ascend 910B2"
+  },
+  {
     "name": "ascend910b3",
     "sku": "Huawei Ascend 910B3"
   },
@@ -42,5 +46,9 @@
   {
     "name": "rtxpro6000",
     "sku": "NVIDIA RTX PRO 6000 Blackwell Server Edition"
+  },
+  {
+    "name": "t4",
+    "sku": "Tesla T4"
   }
 ]
